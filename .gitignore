@@ -1,0 +1,18 @@
+# TCAD / CAD tooling
+*.lock
+*.tmp
+*.bak
+
+# Large transient logs (keep small README logs if needed)
+*.log
+!README*.md
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Optional: uncomment if binary saves should not be in git
+# *.sav
+# *.plt

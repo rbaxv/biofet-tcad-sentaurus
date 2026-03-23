@@ -1,0 +1,30 @@
+* Electrolyte parameters using OxideAsSemiconductor material
+* CRITICAL: Material-specific parameters using nested block syntax
+* This format applies ONLY to OxideAsSemiconductor material
+* Silicon regions remain completely unaffected
+
+Material = "OxideAsSemiconductor" {
+  Epsilon {
+    epsilon = 80.0
+  }
+  
+  Bandgap {
+    Chi0 = 4.05
+    Eg0 = 1.5
+    alpha = 3.56e-4
+    beta = 298.0
+  }
+  
+  EffectiveIntrinsicDensity {
+    Nc300 = 2.4e26
+    Nv300 = 2.4e26
+  }
+  
+  RefractiveIndex {
+    refractiveindex = 1.33
+  }
+  
+  ConstantMobility {
+    mumax = 6.88e-4, 4.98e-4
+  }
+}
